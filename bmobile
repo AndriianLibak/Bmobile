@@ -11,3 +11,6 @@ git remote set-url --delete [--push] <name> <URL>
 git remote [-v | --verbose] show [-n] <name>…​
 git remote prune [-n | --dry-run] <name>…​
 git remote [-v | --verbose] update [-p | --prune] [(<group> | <remote>)…​]
+git add .
+git commit -m "Змінив наповнення сторінки"
+git push
